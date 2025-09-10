@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00D991;
+  --container-center: true;
+  --container-padding: 1.25rem;
+  /* --color-dark-bg: #171923; */
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
